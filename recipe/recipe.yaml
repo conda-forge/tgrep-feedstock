@@ -1,5 +1,5 @@
 context:
-  version: "1.3.0"
+  version: "1.3.1"
 
 package:
   name: tgrep
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/microsoft/tgrep/archive/v${{ version }}.tar.gz
-  sha256: bc38c0e8166055e5f3285eac1ae0bc433ebf6e4c55e612fc026c43ea27f44458
+  sha256: 2eb49f98740a4172a9288100769e429b799745686c1a367a3d20c784fd9d39f2
 
 build:
   number: 0
